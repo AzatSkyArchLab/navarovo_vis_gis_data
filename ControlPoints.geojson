@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "ControlPoints",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "name": "ПНЗ № 1", "address": "ул. Лермонтова, д 1 Г", "type": "krasmeteo" }, "geometry": { "type": "Point", "coordinates": [ 90.322767, 56.035566 ] } },
+{ "type": "Feature", "properties": { "name": "КТ-1 | Лермонтова 33", "address": "ул. Лермонтова, д 33", "type": "КТ" }, "geometry": { "type": "Point", "coordinates": [ 90.323613, 56.031995 ] } },
+{ "type": "Feature", "properties": { "name": "КТ 2 | Промшленный узел, д.35", "address": "мкр. Промшленный узел, д.35", "type": "КТ" }, "geometry": { "type": "Point", "coordinates": [ 90.336931, 56.045308 ] } },
+{ "type": "Feature", "properties": { "name": "КТ 3  | Лермонтова, д 1 Г", "address": "ул. Лермонтова, д 1 Г", "type": "КТ" }, "geometry": { "type": "Point", "coordinates": [ 90.322781, 56.035557 ] } },
+{ "type": "Feature", "properties": { "name": "КТ 4  | Южная д. 1 А", "address": "ул. Южная д. 1 А", "type": "КТ" }, "geometry": { "type": "Point", "coordinates": [ 90.323743, 56.039091 ] } },
+{ "type": "Feature", "properties": { "name": "КТ 5 | Клубная д. 4", "address": "ул. Клубная д. 4", "type": "КТ" }, "geometry": { "type": "Point", "coordinates": [ 90.321386, 56.039495 ] } },
+{ "type": "Feature", "properties": { "name": "КТ 6 | Ачинская д. 1А", "address": "ул. Ачинская д. 1 А", "type": "КТ" }, "geometry": { "type": "Point", "coordinates": [ 90.415948, 56.021307 ] } },
+{ "type": "Feature", "properties": { "name": "АПН  |  Назарово", "address": "ул. Арбузова, 120 Б", "type": "krasecology" }, "geometry": { "type": "Point", "coordinates": [ 90.425399, 56.009284 ] } }
+]
+}

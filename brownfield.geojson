@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "brownfield",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "full_id": "w205583387", "osm_id": "205583387", "osm_type": "way", "landuse": "brownfield", "name": "Завод КПД" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.371089, 56.031974 ], [ 90.376103, 56.030207 ], [ 90.375069, 56.029318 ], [ 90.37473, 56.029418 ], [ 90.372064, 56.028195 ], [ 90.368204, 56.029495 ], [ 90.371089, 56.031974 ] ] ] } },
+{ "type": "Feature", "properties": { "full_id": "w209717562", "osm_id": "209717562", "osm_type": "way", "landuse": "brownfield", "name": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.363638, 56.030376 ], [ 90.363499, 56.030255 ], [ 90.363027, 56.030424 ], [ 90.363166, 56.030545 ], [ 90.363638, 56.030376 ] ] ] } },
+{ "type": "Feature", "properties": { "full_id": "w1030450846", "osm_id": "1030450846", "osm_type": "way", "landuse": "brownfield", "name": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.317997, 56.03931 ], [ 90.31849, 56.039232 ], [ 90.318647, 56.039543 ], [ 90.320193, 56.0393 ], [ 90.320054, 56.039024 ], [ 90.320626, 56.038934 ], [ 90.320359, 56.038403 ], [ 90.317747, 56.038814 ], [ 90.317997, 56.03931 ] ] ] } }
+]
+}

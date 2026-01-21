@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "transmission",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "full_id": "r7258858", "osm_id": "7258858", "osm_type": "relation", "location": null, "frequency": null, "voltage": "220000", "substation": "transmission", "power": "substation", "official_short_type": "ОРУ", "type": "multipolygon", "name": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.352405, 56.041197 ], [ 90.351289, 56.040281 ], [ 90.349162, 56.041059 ], [ 90.348395, 56.040443 ], [ 90.345077, 56.041691 ], [ 90.344975, 56.042259 ], [ 90.346077, 56.043184 ], [ 90.346171, 56.043152 ], [ 90.346488, 56.04342 ], [ 90.348287, 56.042767 ], [ 90.348524, 56.042757 ], [ 90.348786, 56.042658 ], [ 90.348719, 56.042593 ], [ 90.350723, 56.04185 ], [ 90.352405, 56.041197 ] ] ] } },
+{ "type": "Feature", "properties": { "full_id": "r7258859", "osm_id": "7258859", "osm_type": "relation", "location": "outdoor", "frequency": "50", "voltage": "500000", "substation": "transmission", "power": "substation", "official_short_type": "ОРУ", "type": "multipolygon", "name": "Назаровская ГРЭС" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.352775, 56.038851 ], [ 90.354301, 56.040094 ], [ 90.354022, 56.040207 ], [ 90.355274, 56.041256 ], [ 90.359199, 56.039762 ], [ 90.359558, 56.039366 ], [ 90.357066, 56.037297 ], [ 90.352775, 56.038851 ] ] ] } }
+]
+}

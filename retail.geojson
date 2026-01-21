@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "retail",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "full_id": "w221143146", "osm_id": "221143146", "osm_type": "way", "landuse": "retail", "amenity": "marketplace", "name": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.409277, 56.006674 ], [ 90.40936, 56.006303 ], [ 90.408832, 56.006266 ], [ 90.408864, 56.006126 ], [ 90.408311, 56.006087 ], [ 90.40825, 56.006359 ], [ 90.408719, 56.006392 ], [ 90.408665, 56.006631 ], [ 90.409277, 56.006674 ] ] ] } },
+{ "type": "Feature", "properties": { "full_id": "w298485210", "osm_id": "298485210", "osm_type": "way", "landuse": "retail", "amenity": null, "name": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.327084, 56.052107 ], [ 90.326775, 56.052322 ], [ 90.327001, 56.052423 ], [ 90.327309, 56.052208 ], [ 90.327084, 56.052107 ] ] ] } },
+{ "type": "Feature", "properties": { "full_id": "w298197871", "osm_id": "298197871", "osm_type": "way", "landuse": null, "amenity": "marketplace", "name": "Вещевой рынок" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.403535, 56.016921 ], [ 90.404264, 56.016478 ], [ 90.403535, 56.015584 ], [ 90.402438, 56.015108 ], [ 90.401826, 56.015731 ], [ 90.402578, 56.01609 ], [ 90.402351, 56.016514 ], [ 90.403535, 56.016921 ] ] ] } }
+]
+}

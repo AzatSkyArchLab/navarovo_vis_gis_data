@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "construction",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "full_id": "w204613831", "osm_id": "204613831", "osm_type": "way", "landuse": "construction" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.417366, 56.01724 ], [ 90.417546, 56.017145 ], [ 90.417465, 56.016666 ], [ 90.416287, 56.016673 ], [ 90.416206, 56.016952 ], [ 90.416226, 56.017079 ], [ 90.416416, 56.017276 ], [ 90.417366, 56.01724 ] ] ] } },
+{ "type": "Feature", "properties": { "full_id": "w212614723", "osm_id": "212614723", "osm_type": "way", "landuse": "construction" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 90.344414, 56.033408 ], [ 90.346154, 56.034833 ], [ 90.349183, 56.033739 ], [ 90.347024, 56.031931 ], [ 90.345393, 56.030626 ], [ 90.342398, 56.03172 ], [ 90.344414, 56.033408 ] ] ] } }
+]
+}
